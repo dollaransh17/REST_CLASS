@@ -1,0 +1,25 @@
+
+.username{
+    color: blueviolet;
+
+}
+h2{
+    color: red;
+    text-align: center;
+    font-size: 50px;
+}
+#anchor{
+    color: black;
+}
+.container{
+    background-color: yellowgreen;
+    margin: 5px;
+   
+}
+body {
+    margin: 0;                 /* Remove default margin */
+    border: 6px solid black;  /* Black border around viewport */
+    height: 120vh;             /* Full viewport height */
+    box-sizing: border-box;   /* Include border in total size*/
+  }
+  
